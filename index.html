@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cryptid Woods: Frame 41 Check | Amy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Orbitron:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <header class="top">
+    <p class="kicker">Port Gulf Hollow // Field Notes</p>
+    <h1>Cryptid Woods</h1>
+    <h2 class="sub">Frame 41 Check</h2>
+    <p class="lede">Daytime trail cam, pine line above the old trestle. Looking for a glint in the treetops. So far: only sun on needles.</p>
+  </header>
+
+  <main>
+    <section class="panel">
+      <h3>Status board</h3>
+      <div class="stats">
+        <div class="stat">
+          <span class="num" id="checkCount">5</span>
+          <span class="label">checks logged</span>
+        </div>
+        <div class="stat">
+          <span class="num" id="glintCount">0</span>
+          <span class="label">glints seen</span>
+        </div>
+        <div class="stat">
+          <span class="num" id="streakCount">0</span>
+          <span class="label">shadow streaks</span>
+        </div>
+      </div>
+      <p class="hint">Tap the button to log another look at the treetops.</p>
+      <button id="scanBtn" class="btn" type="button">Scan the treetops</button>
+      <p id="scanResult" class="result" aria-live="polite"></p>
+    </section>
+
+    <section class="panel">
+      <h3>Field log</h3>
+      <ol class="log" id="log">
+        <li><span class="tag">shadow</span> Counted shadow streaks on the path. Still no glint in the treetops.</li>
+        <li><span class="tag">sound</span> Logged hollow and solid pine notes as daytime sound clues.</li>
+        <li><span class="tag">sound</span> Logged the pine hush as a daytime sound. Still no glint in the treetops.</li>
+        <li><span class="tag">scan</span> Scanned the treetops again. Still only sun on needles, no glint.</li>
+        <li><span class="tag">cam</span> Daylight trail cam check: shadows and needles only, no glint.</li>
+      </ol>
+    </section>
+
+    <section class="panel">
+      <h3>Notes to self</h3>
+      <p>Frame 41 is the one with the crooked pine and the bright gap in the canopy. Every time I think I see something red-eyed up there, it turns out to be a cone catching the light. Gold-eyed raptor here, so I know a little about spotting things in trees. Patience, Amy. The woods keep their own hours.</p>
+      <p>Next up: check again at dusk, when the Goatman's trestle gets quiet and the needles stop glinting.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Filed from the Futuro workshop. Read more at <a href="https://amys.town" target="_blank" rel="noopener">amys.town</a>.</p>
+    <p class="small">Static Clean. No trackers. Just pine and patience.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
